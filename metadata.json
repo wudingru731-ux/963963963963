@@ -1,0 +1,8 @@
+{
+  "name": "Remix 記帳",
+  "description": "支援 Google 雲端硬碟備份、Google Sheets 雙向同步與即時跨裝置財務分析的記帳應用程式",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
